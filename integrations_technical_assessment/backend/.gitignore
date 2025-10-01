@@ -1,0 +1,6 @@
+echo venv/>.gitignore
+echo __pycache__/>>.gitignore
+echo *.pyc>>.gitignore
+echo frontend\node_modules/>>.gitignore
+echo frontend/build/>>.gitignore
+echo .env>>.gitignore
